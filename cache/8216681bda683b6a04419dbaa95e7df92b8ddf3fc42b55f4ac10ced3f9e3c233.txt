@@ -2,7 +2,7 @@ CatapangJay/parcel-tracking-system-admin-v2 0 0 0
 CatapangJay/parcel-tracking-system-web 0 0 0
 jomielenriquez/AccessSystem 11 130262 118
 jomielenriquez/AccountingSystem 2 371858 3
-jomielenriquez/Admission 601 1144010 57186
+jomielenriquez/Admission 650 1157076 58622
 jomielenriquez/AdmissionSystemDocu 6 0 0
 jomielenriquez/AirWatchV2 48 476777 2962
 jomielenriquez/App7 2 30695 0
@@ -27,7 +27,7 @@ jomielenriquez/ESP32Async 1 2 0
 jomielenriquez/ESP32usingTRC 0 0 0
 jomielenriquez/ESP32withSDCardModule 0 0 0
 jomielenriquez/Enriquez_Jomiel_MOVIE 14 89675 223
-jomielenriquez/Enrollment 143 58816 10849
+jomielenriquez/Enrollment 146 58984 10857
 jomielenriquez/Exam_Repo 0 0 0
 jomielenriquez/Exams 0 0 0
 jomielenriquez/FaceRecognation 2 275 0
@@ -61,7 +61,7 @@ jomielenriquez/RainfallAPI 8 1005 137
 jomielenriquez/RandomQuoteMachine 5 250 118
 jomielenriquez/ReactMarkdownPreviewer 5 17932 33
 jomielenriquez/SSFBC_repo 8 459 162
-jomielenriquez/SchoolPortal 102 99993 1580
+jomielenriquez/SchoolPortal 110 103619 1979
 jomielenriquez/SmartWasteCollectionSystem 79 469237 387262
 jomielenriquez/Sprout.Exam.WebApp 12 21172 190
 jomielenriquez/SystemCore 34 135179 32306
